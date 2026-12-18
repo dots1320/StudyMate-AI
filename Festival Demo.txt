@@ -1,0 +1,75 @@
+StudyMate AI
+Study Smarter, Not Harder.
+
+A three-person demo for the AI Festival Challenge
+Approximate running time  2 minutes
+
+Before the presentation
+Open StudyMate AI.html in a regular Chrome window. The file works offline.
+Use one laptop and hand off between speakers. The app keeps its records
+in that browser, so the team can use the same student profile throughout.
+
+The first launch creates sample activities relative to today. For a fresh
+rehearsal, open Settings and choose Reset demo. Confirm only if you intend
+to replace all saved data in this copy, including your own changes.
+
+1. The student’s problem   |   30 seconds
+
+Show the Dashboard. Point to tomorrow’s Calculus midterm and the Marketing
+case study due the following day.
+
+“Alex has four courses and several deadlines. When everything feels urgent,
+it’s easy to put off deciding what to do first. Alex can see what’s due
+today and which exams and assignments are coming up.”
+
+Check Review calculus notes. Show Task completion moving from 65% to 70%.
+
+“One tap updates the day’s workload and the completion rate. But how
+should Alex use the rest of the week?”
+
+2. The scheduling decision   |   55 seconds
+
+Open AI Study Planner. Leave two available hours per day and select
+Generate plan. Expand How is this time allocated? and open a later day.
+
+“Our planner runs locally. Its rules give more weight to difficult
+subjects and exams that are close. It looks for free time around existing
+study sessions and exams. Once an exam has passed, the remaining time
+can go toward the other courses.”
+
+Change the hours to 1.5 and choose Regenerate plan. Compare the new total.
+Save the plan. Open View calendar and select a date to see its full agenda.
+
+“Alex just lost half an hour a day to a new commitment. Here’s how the
+plan adapts. Saving it adds the sessions to the calendar. Alex can still
+edit a session when plans change.”
+
+3. From plan to action   |   35 seconds
+
+Open Focus Timer. Choose Mathematics and start a focus session. Navigate
+to Progress Tracker. On desktop the sidebar clock keeps counting down.
+
+“Alex can focus for 25 minutes and take a five-minute break. A finished
+focus session logs its subject and duration. The charts show where the
+study time went over the last seven days.”
+
+Pause the timer. On the Dashboard, mark one unfinished study session
+complete. Reopen Progress Tracker to show the change in recorded hours.
+
+“The calendar shows what Alex intends to do. The charts show what Alex
+has finished. That’s the difference we want students to see each week.”
+
+
+If the judges ask
+
+• The scheduler uses weighted rules. It requires no external model, API key
+  or network connection. Regenerating can change methods and time allocation.
+• The daily budget covers new study time. Close deadlines, time already
+  elapsed today and calendar conflicts can leave less time available.
+• Unfinished tasks count toward the overall completion percentage. The
+  seven-day study chart counts completed sessions and time logged manually.
+  Log each block of work once, using the timer or the calendar.
+• Each browser and file location keeps its own data. The hosted version
+  and the desktop file are independent. Clearing browser data can erase it.
+• The app has an English interface. The browser and device choose native
+  date and time picker formats.
